@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="icon-shield" viewBox="0 0 24 24" fill="none">
+    <path d="M12 3l8 4v5c0 5.25-3.5 9.74-8 11-4.5-1.26-8-5.75-8-11V7l8-4z" stroke="#1a3a5d" stroke-width="2"/>
+    <path d="M9 12l2 2 4-4" stroke="#1a3a5d" stroke-width="2"/>
+  </symbol>
+  <symbol id="icon-star" viewBox="0 0 24 24" fill="none">
+    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" stroke="#e67c23" stroke-width="2"/>
+  </symbol>
+  <symbol id="icon-lock" viewBox="0 0 24 24" fill="none">
+    <rect x="5" y="11" width="14" height="8" rx="2" stroke="#1a3a5d" stroke-width="2"/>
+    <path d="M7 11V7a5 5 0 0110 0v4" stroke="#1a3a5d" stroke-width="2"/>
+  </symbol>
+</svg>
